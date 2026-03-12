@@ -53,3 +53,4 @@ gradlew build
 5. Find the resulting APK in the app/build/outputs/apk/release/ directory.
 
 # androidhmdm
+# androidhmdm
